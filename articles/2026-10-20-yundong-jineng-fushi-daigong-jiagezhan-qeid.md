@@ -64,6 +64,7 @@ date: 2026-10-20
 ## 📚 延伸閱讀（相關主題）
 
 - [機能紡織升級路徑：同質化怎麼破？](/articles/2026-09-02-gongneng-fangzhi-qeid-shengji-lujing)
+- [常溫遠紅外線代工：QEID 製程與襪品 MOQ 計價](/qeid-far-infrared-b2b.html)
 
 
 *本文為產業知識與商業策略分享，不構成任何專業建議。*
