@@ -86,3 +86,9 @@ layout: default
 - 官網：[www.tfbio.com.tw](https://www.tfbio.com.tw/)
 - 商城：[tfbio168.waca.shop](https://tfbio168.waca.shop/)
 - LINE 專人諮詢：[@844bmpda](https://line.me/ti/p/@844bmpda)
+
+## 下一步：把「可驗證的差異」放進你的產品
+
+- [常溫遠紅外線加值處理｜機能紡織、襪品、護具、寢具的代工規格](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b.html)
+- [能量飾品 OEM／ODM 代工](https://taki0925.github.io/tfbio-geo-blog/aiwuxian-qeid-jewelry.html)
+
