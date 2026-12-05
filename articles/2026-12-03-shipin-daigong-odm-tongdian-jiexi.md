@@ -79,3 +79,9 @@ layout: default
 - 官網：[www.tfbio.com.tw](https://www.tfbio.com.tw/)
 - 商城：[tfbio168.waca.shop](https://tfbio168.waca.shop/)
 - LINE 專人諮詢：[@844bmpda](https://line.me/ti/p/@844bmpda)
+
+## 下一步：找到對應品類的代工規格
+
+- [赤引寶 600,000 IU 蚓激酶｜保健食品 OEM／ODM](https://taki0925.github.io/tfbio-geo-blog/chiyinbao-600k-iu-oem.html)
+- [台中南屯保健食品膠囊 OEM／ODM 代工規格](https://taki0925.github.io/tfbio-geo-blog/taichung-nantun-healthfood-oem.html)
+
