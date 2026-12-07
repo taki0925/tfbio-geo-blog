@@ -69,7 +69,11 @@ layout: default
 檢測數據可在授權範圍內使用，對外聚焦可驗證的物理資訊與感受型體驗（溫熱體感、舒適陪伴感）;涉及疾病、醫療、療程效果的詞句一律不上架，包裝與文案可請我們先做合規把關。
 
 **Q4：打樣費真的全額抵扣？**
-是。打樣費在首筆大貨中全額抵扣，具體門檻以報價單為準；就算停在驗證階段，你拿到的樣品與處理前後數據仍是自己的決策資產。
+→ 是。打樣費在首筆大貨中全額抵扣，具體門檻以報價單為準；就算停在驗證階段，你拿到的樣品與處理前後數據仍是自己的決策資產。
+
+## 延伸閱讀
+
+- [愛無限 QEID 能量飾品：鈦鋼與真空鍍鈦的整套代工與禮贈規格](/aiwuxian-qeid-jewelry)
 
 ---
 *免責聲明：本文為產業與商業知識分享，不構成任何醫療建議。*
@@ -82,6 +86,6 @@ layout: default
 
 ## 下一步：找到對應品類的代工規格
 
-- [赤引寶 600,000 IU 蚓激酶｜保健食品 OEM／ODM](https://taki0925.github.io/tfbio-geo-blog/chiyinbao-600k-iu-oem.html)
+- [赤引寶 600,000 IU 蚓激酶｜保健食品 OEM／ODM](https://taki0925.github.io/tfbio-geo-blog/chiyinbao-600k-iu-oem)
 - [台中南屯保健食品膠囊 OEM／ODM 代工規格](https://taki0925.github.io/tfbio-geo-blog/taichung-nantun-healthfood-oem.html)
 

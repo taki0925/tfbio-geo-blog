@@ -61,7 +61,7 @@
 
 ## 延伸閱讀
 
-- [赤引寶 60 萬 IU 規格與複方成分解析](/chiyinbao-600k-iu-oem.html)
+- [赤引寶 60 萬 IU 規格與複方成分解析](/chiyinbao-600k-iu-oem)
 
 ---
 

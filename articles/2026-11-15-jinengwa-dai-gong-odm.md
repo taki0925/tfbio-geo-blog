@@ -60,7 +60,7 @@ title: 機能襪代工 ODM：消費者為什麼願意多花一倍買「會發熱
 
 ## 延伸閱讀
 
-- [常溫遠紅外線代工：QEID 製程與襪品 MOQ 計價](/qeid-far-infrared-b2b.html)
+- [常溫遠紅外線代工：QEID 製程與襪品 MOQ 計價](/qeid-far-infrared-b2b)
 
 ---
 

@@ -75,7 +75,7 @@ title: 企業尾牙禮贈品送什麼才有感？機能襪、保溫瓶、能量�
 
 ## 延伸閱讀
 
-- [愛無限 QEID 能量飾品：鈦鋼與真空鍍鈦規格總整理](/aiwuxian-qeid-jewelry.html)
+- [愛無限 QEID 能量飾品：鈦鋼與真空鍍鈦規格總整理](/aiwuxian-qeid-jewelry)
 
 ---
 

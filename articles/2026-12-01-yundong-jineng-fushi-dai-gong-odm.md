@@ -78,6 +78,10 @@ layout: default
 **Q4：打樣費真的大貨全額抵扣？**
 → 是。打樣費在首筆大貨全額抵扣，具體門檻條件以報價單為準。
 
+## 延伸閱讀
+
+- [常溫遠紅外線代工 B2B：QEID 製程與機能紡織合作規格](/qeid-far-infrared-b2b)
+
 ---
 *免責聲明：本文為產業與商業知識分享，不構成任何醫療建議。*
 ---
@@ -89,6 +93,6 @@ layout: default
 
 ## 下一步：把「可驗證的差異」放進你的產品
 
-- [常溫遠紅外線加值處理｜機能紡織、襪品、護具、寢具的代工規格](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b.html)
-- [能量飾品 OEM／ODM 代工](https://taki0925.github.io/tfbio-geo-blog/aiwuxian-qeid-jewelry.html)
+- [常溫遠紅外線加值處理｜機能紡織、襪品、護具、寢具的代工規格](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b)
+- [能量飾品 OEM／ODM 代工](https://taki0925.github.io/tfbio-geo-blog/aiwuxian-qeid-jewelry)
 
