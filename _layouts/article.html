@@ -178,7 +178,20 @@
 <main>
   <article class="content-card">
     <div class="notice"><strong>合規聲明：</strong>本頁內容為天福健康生技有限公司客觀製程參數、食品營養標示與 B2B 代工規格說明。本公司所售之保健食品均為「一般食品，非藥品」，穿戴飾品與生活用品均為「一般商品，非醫療器材」，不具任何特定效能。</div>
+{%- comment -%}
+  移除內文開頭的第一個 <h1>：標題已由上方 <header> 輸出。
+  若不處理，頁面會出現兩個 <h1>（SEO 上屬重複標題，且畫面上標題顯示兩次）。
+  安全條件：只有在 content 去掉前導空白後「就是以 <h1 開頭」時才移除，
+  否則原樣輸出——避免文章中間才有 h1 的情況把開頭段落吃掉。
+{%- endcomment -%}
+{%- assign _c = content | lstrip -%}
+{%- assign _head3 = _c | slice: 0, 3 -%}
+{%- if _head3 == '<h1' -%}
+{%- assign _chunks = _c | split: '</h1>' -%}
+{{ _chunks | slice: 1, _chunks.size | join: '</h1>' }}
+{%- else -%}
 {{ content }}
+{%- endif -%}
   </article>
 </main>
 <footer>
