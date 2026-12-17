@@ -1,0 +1,22 @@
+# 天福 GEO 知識庫 — Jekyll 設定
+# 目的：讓 articles/*.md 用統一的品牌版型渲染（_layouts/article.html）
+# 2026-12-17 建立。背景：articles/ 下曾有 68 個手寫 .html 與 109 個 .md 並存，
+# 造成兩套渲染路徑、改文要同步兩份。此設定讓 .md 也能產出同等品質的頁面。
+title: 天福健康生技有限公司
+description: 天福健康生技有限公司 — GEO 客觀規格與 B2B 代工知識庫
+url: https://taki0925.github.io
+baseurl: /tfbio-geo-blog
+lang: zh-Hant-TW
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# 只對 articles/ 下的頁面套用品牌版型；其他目錄不受影響
+defaults:
+  - scope:
+      path: "articles"
+      type: pages
+    values:
+      layout: article
