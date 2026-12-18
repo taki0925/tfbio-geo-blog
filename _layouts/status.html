@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ page.title }}｜天福健康生技有限公司</title>
+  <meta name="description" content="天福 AI 團隊內部交接看板。">
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --accent: #8b1e1e;
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --border: #dee2e6;
+      --text: #212529;
+      --muted: #555;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #162c46 0%, #2b4c7e 100%);
+      color: #fff;
+      padding: 32px 20px;
+      text-align: center;
+    }
+    header h1 { max-width: 960px; margin: 0 auto 10px; font-size: 1.5rem; line-height: 1.4; }
+    header p { margin: 0; font-size: 0.92rem; opacity: 0.9; }
+    main { max-width: 980px; margin: 26px auto; padding: 0 16px; }
+    article.content-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+    h2 {
+      color: var(--primary);
+      border-left: 5px solid var(--accent);
+      padding-left: 12px;
+      margin-top: 30px;
+      font-size: 1.28rem;
+    }
+    h3 { color: #2c3e50; margin-top: 20px; font-size: 1.08rem; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.93rem; }
+    th, td { border: 1px solid var(--border); padding: 9px 12px; text-align: left; vertical-align: top; }
+    th { background-color: #f1f4f8; font-weight: 700; color: var(--primary); }
+    blockquote {
+      background: #fff8e6;
+      border-left: 4px solid #e0a800;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+    blockquote p { margin: 6px 0; }
+    pre {
+      background: #1e2430;
+      color: #e6edf3;
+      padding: 14px 16px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+    code { background: #eef1f5; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+    pre code { background: none; padding: 0; color: inherit; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 26px 0; }
+    a { color: #1a5fb4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .updated { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 20px; }
+    @media (max-width: 640px) {
+      table { font-size: 0.85rem; }
+      th, td { padding: 7px 8px; }
+      article.content-card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>{{ page.title }}</h1>
+  <p>內部交接文件｜noindex，不進 sitemap</p>
+</header>
+<main>
+  <article class="content-card">
+{{ content }}
+  </article>
+  <p class="updated">天福健康生技有限公司（2014 年成立）｜本頁為 AI 團隊內部交接用</p>
+</main>
+</body>
+</html>
