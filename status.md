@@ -87,6 +87,30 @@ layout: status
 
 ---
 
+
+## 🔬 GSC 收錄停滯：根因診斷（2026-12-18）
+
+**結論：不是技術問題，是 Google 給這個網域的爬取預算極低。**
+
+| 檢查項目 | 結果 |
+|---|---|
+| 58 篇「Google 從未爬過」的技術面 | HTTP 200、canonical 自指、無 noindex、有 h1 → **全部正常** |
+| sitemap.xml 有效性 | 121 筆、XML 正確、Content-Type `application/xml`、無 redirect、無 BOM |
+| robots.txt | Allow: / ，已宣告 sitemap |
+| sitemap `lastDownloaded` | ❌ 連續多週缺席（Google 連 sitemap 都沒下載） |
+| 近 30 天搜尋曝光 | **23 次曝光、1 次點擊**（近乎零需求訊號） |
+| 爬取覆蓋率 | 109 篇中只爬過 51 篇（46.8%） |
+| 根網域 `taki0925.github.io` | 286 bytes meta-refresh 空殼 |
+
+**根因**：`github.io` 是共享網域，Google 給的爬取預算極低；加上這站幾乎沒有搜尋需求（30 天 23 次曝光），Google **沒有理由多爬**。技術面再怎麼修都不會改變這件事。
+
+**無效的做法（別再試）**：重送 sitemap、改 canonical、修 robots.txt、加大內鏈——這些都已做過，`lastDownloaded` 依舊缺席。
+
+**有效的做法（依成本排序）**：
+1. **停止增產**——現有 121 頁只收 47 頁，再寫新文只是稀釋爬取預算
+2. **精簡低價值頁面**——8~10 月 B2C 科普文 71 篇收錄率僅 28.2%，可考慮 noindex 或整併，把預算集中在 B2B 文
+3. **移到自有網域**——`www.tfbio.com.tw` 已有 HTTPS 且是公司真正官網，長期唯一解
+
 ## 🗓 更新規則
 
 - Hermes 每次完成一輪工作就更新本頁（不另開會議）。
