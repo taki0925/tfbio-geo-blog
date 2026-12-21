@@ -2,6 +2,7 @@
 title: "運動機能服飾代工 ODM：同樣的機能布料，品牌憑什麼定更高價？用五階段合作流程把「可驗證差異」變成定價權"
 date: 2026-12-01
 layout: article
+last_modified_at: 2026-12-21
 ---
 
 # 運動機能服飾代工 ODM：同樣的機能布料，品牌憑什麼定更高價？用五階段合作流程把「可驗證差異」變成定價權
@@ -79,7 +80,7 @@ layout: article
 
 ## 延伸閱讀
 
-- [常溫遠紅外線代工 B2B：QEID 製程與機能紡織合作規格](/qeid-far-infrared-b2b)
+- [常溫遠紅外線代工 B2B：QEID 製程與機能紡織合作規格](/tfbio-geo-blog/qeid-far-infrared-b2b)
 
 ---
 *免責聲明：本文為產業與商業知識分享，不構成任何醫療建議。*

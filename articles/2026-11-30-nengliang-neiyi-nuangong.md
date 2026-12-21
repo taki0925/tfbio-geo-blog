@@ -1,6 +1,7 @@
 ---
 title: "遠紅外線機能內衣是智商稅嗎？先看懂「保暖有感」與「誇大宣稱」的界線（2026 選購指南）"
 date: 2026-11-30
+last_modified_at: 2026-12-21
 ---
 
 # 遠紅外線機能內衣是智商稅嗎？先看懂「保暖有感」與「誇大宣稱」的界線（2026 選購指南）
@@ -60,8 +61,8 @@ A：怕冷、想獲得溫暖體感的人最適合；孕婦、嬰幼兒、敏感�
 
 如果你是有自有品牌的內著廠，想在不換紗線、不開新模、不改產線的前提下把現有款式升級：
 
-- [常溫遠紅外線加值處理｜B2B 代工服務與製程說明](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b.html)
-- [機能襪品量產 MOQ 與分段計價](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b.html)
+- [常溫遠紅外線加值處理｜B2B 代工服務與製程說明](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b)
+- [機能襪品量產 MOQ 與分段計價](https://taki0925.github.io/tfbio-geo-blog/qeid-far-infrared-b2b)
 
 ## 想了解更多、或體驗能量產品？
 

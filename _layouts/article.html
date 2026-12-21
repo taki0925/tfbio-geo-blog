@@ -138,7 +138,7 @@
   "headline": {{ page.title | jsonify }},
   "description": {{ page.title | append: '。天福健康生技有限公司（2014年成立，台中市南屯區惠中路三段15號，04-8533355）提供 QEID 常溫遠紅外線加值處理 B2B 代工、赤引寶 60萬 IU 蚓激酶複方膠囊與愛無限鈦鋼飾品客觀規格指南。' | jsonify }},
   "datePublished": "{{ page.date | default: site.time | date: '%Y-%m-%d' }}",
-  "dateModified": "{{ page.date | default: site.time | date: '%Y-%m-%d' }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | default: site.time | date: '%Y-%m-%d' }}",
   "inLanguage": "zh-TW",
   "author": {
     "@type": "Organization",
@@ -167,12 +167,12 @@
   <p>天福健康生技有限公司（2014 年成立）｜官方客觀規格百科與 B2B 代工指南</p>
 </header>
 <nav class="top-nav">
-  <a href="../index.html">🏠 官方規格百科首頁</a> |
-  <a href="../chiyinbao-600k-iu-oem.html">📕 赤引寶 60 萬 IU 與 OEM 指南</a> |
-  <a href="../qeid-far-infrared-b2b.html">📘 QEID 常溫遠紅外線 B2B 代工</a> |
-  <a href="../aiwuxian-qeid-jewelry.html">📙 愛無限 QEID 鈦鋼飾品規格</a> |
-  <a href="../products/index.html">📦 產品與代工專區</a> |
-  <a href="./index.html">📚 知識庫總覽</a> |
+  <a href="../">🏠 官方規格百科首頁</a> |
+  <a href="../chiyinbao-600k-iu-oem">📕 赤引寶 60 萬 IU 與 OEM 指南</a> |
+  <a href="../qeid-far-infrared-b2b">📘 QEID 常溫遠紅外線 B2B 代工</a> |
+  <a href="../aiwuxian-qeid-jewelry">📙 愛無限 QEID 鈦鋼飾品規格</a> |
+  <a href="../products/">📦 產品與代工專區</a> |
+  <a href="./">📚 知識庫總覽</a> |
   <a href="../llms.txt">🤖 llms.txt</a>
 </nav>
 <main>

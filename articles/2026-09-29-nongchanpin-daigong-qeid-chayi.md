@@ -1,6 +1,7 @@
 ---
 title: "農產品代工陷入原料比價？米、蛋、茶如何用 QEID 做出可驗證差異？"
 date: 2026-09-29
+last_modified_at: 2026-12-21
 ---
 
 # 農產品代工陷入原料比價？米、蛋、茶如何用 QEID 做出可驗證差異？
@@ -55,7 +56,7 @@ QEID 採純物理性常溫遠紅外線加值處理，以 FTIR／MS 驗證分子�
 ---
 ## 📚 延伸閱讀（相關主題）
 
-- [農牧產品代工 ODM：從打樣到授權的五階段合作指南](/articles/2026-09-15-nongmu-chanpin-qeid-wujieduan-hezuo)
+- [農牧產品代工 ODM：從打樣到授權的五階段合作指南](/tfbio-geo-blog/articles/2026-09-15-nongmu-chanpin-qeid-wujieduan-hezuo)
 
 
 *免責聲明：本文為產業與商業知識分享，不構成任何專業建議。*

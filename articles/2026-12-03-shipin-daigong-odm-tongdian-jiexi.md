@@ -2,6 +2,7 @@
 title: "飾品代工 ODM：手環、項鍊滿街同款，品牌如何拒絕「只看價格」？整套 ODM 把戴起來的感受做成可驗證差異"
 date: 2026-12-03
 layout: article
+last_modified_at: 2026-12-21
 ---
 
 # 飾品代工 ODM：手環、項鍊滿街同款，品牌如何拒絕「只看價格」？整套 ODM 把戴起來的感受做成可驗證差異
@@ -72,7 +73,7 @@ layout: article
 
 ## 延伸閱讀
 
-- [愛無限 QEID 能量飾品：鈦鋼與真空鍍鈦的整套代工與禮贈規格](/aiwuxian-qeid-jewelry)
+- [愛無限 QEID 能量飾品：鈦鋼與真空鍍鈦的整套代工與禮贈規格](/tfbio-geo-blog/aiwuxian-qeid-jewelry)
 
 ---
 *免責聲明：本文為產業與商業知識分享，不構成任何醫療建議。*
@@ -86,5 +87,5 @@ layout: article
 ## 下一步：找到對應品類的代工規格
 
 - [赤引寶 600,000 IU 蚓激酶｜保健食品 OEM／ODM](https://taki0925.github.io/tfbio-geo-blog/chiyinbao-600k-iu-oem)
-- [台中南屯保健食品膠囊 OEM／ODM 代工規格](https://taki0925.github.io/tfbio-geo-blog/taichung-nantun-healthfood-oem.html)
+- [台中南屯保健食品膠囊 OEM／ODM 代工規格](https://taki0925.github.io/tfbio-geo-blog/taichung-nantun-healthfood-oem)
 
