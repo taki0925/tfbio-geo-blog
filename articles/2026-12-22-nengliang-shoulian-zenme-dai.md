@@ -56,6 +56,8 @@ last_modified_at: 2026-12-22
 
 想一次看完整系列規格（鈦鋼、荷蘭真空離子鍍鈦、日常配戴注意事項），可參考：[愛無限 QEID 常溫遠紅外線飾品規格總整理](/tfbio-geo-blog/aiwuxian-qeid-jewelry)。
 
+想比較遠紅外線鈦鋼手鍊、項鍊的材質、表面處理與檢測說法，可看：[遠紅外線鈦鋼手鍊、項鍊怎麼挑？](/tfbio-geo-blog/articles/2026-11-16-taigang-shipin-zenme-tiao)。
+
 ## FAQ
 
 **Q1：能量手鍊和一般手鍊差在哪？**
