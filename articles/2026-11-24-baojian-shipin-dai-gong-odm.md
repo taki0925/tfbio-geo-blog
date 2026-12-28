@@ -1,7 +1,7 @@
 ---
 title: 保健食品代工 ODM：成分表越寫越長，消費者還是只會比價？用五階段合作流程把「可驗證差異」變成定價理由
 date: 2026-11-24
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # 保健食品代工 ODM：成分表越寫越長，消費者還是只會比價？用五階段合作流程把「可驗證差異」變成定價理由
@@ -81,6 +81,7 @@ last_modified_at: 2026-12-21
 ## 📚 延伸閱讀（相關主題）
 
 - [赤引寶 60 萬 IU 規格與複方成分解析](/tfbio-geo-blog/chiyinbao-600k-iu-oem)
+- [保健食品導入 QEID 五階段指南：打樣、驗證與合規用詞](/tfbio-geo-blog/articles/2026-10-02-baojian-shipin-qeid-wujieduan-hegui-zhinan)
 
 
 ---

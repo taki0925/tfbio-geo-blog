@@ -1,6 +1,6 @@
 ---
 title: 日用品代工 ODM：保溫瓶、燈具機能化，先要「打樣數據」還是先開模？五階段決策指南
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # 日用品代工 ODM：保溫瓶、燈具機能化，先要「打樣數據」還是先開模？五階段決策指南
@@ -80,6 +80,7 @@ QEID（專利量子植入）的路徑不同：不改你的配方、不換材質�
 ## 📚 延伸閱讀（相關主題）
 
 - [愛無限 QEID 遠紅外線飾品代工 ODM 指南](/tfbio-geo-blog/aiwuxian-qeid-jewelry)
+- [日用品代工 ODM：保溫杯怎麼做出差異？4 個可驗證數字](/tfbio-geo-blog/articles/2026-12-24-riyongpin-baowenbei-daigong)
 
 *免責聲明：本文為產業與商業知識分享，不構成任何醫療建議。*
 ---

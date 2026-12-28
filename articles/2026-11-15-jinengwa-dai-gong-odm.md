@@ -1,6 +1,6 @@
 ---
 title: 機能襪代工 ODM：消費者為什麼願意多花一倍買「會發熱的襪子」？把保暖講成感受，是品牌溢價的起點
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # 機能襪代工 ODM：消費者為什麼願意多花一倍買「會發熱的襪子」？把保暖講成感受，是品牌溢價的起點
@@ -62,6 +62,7 @@ last_modified_at: 2026-12-21
 ## 延伸閱讀
 
 - [常溫遠紅外線代工：QEID 製程與襪品 MOQ 計價](/tfbio-geo-blog/qeid-far-infrared-b2b)
+- [遠紅外線機能襪耐洗驗收 3 重點：洗幾次還有感？](/tfbio-geo-blog/articles/2026-09-11-yuan-hong-wai-xian-ji-neng-wa-nai-xi-yan-shou)
 
 ---
 
