@@ -192,6 +192,18 @@
 {%- else -%}
 {{ content }}
 {%- endif -%}
+
+    {%- assign _relslug = page.name | remove: '.md' | remove: '.html' -%}
+    {%- assign _related = site.data.related[_relslug] -%}
+    {%- if _related and _related.size > 0 %}
+    <hr>
+    <h2>相關文章</h2>
+    <ul class="related-list">
+      {%- for r in _related %}
+      <li><a href="{{ r.url }}">{{ r.text }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
   </article>
 </main>
 <footer>
