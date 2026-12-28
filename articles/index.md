@@ -1,6 +1,6 @@
 ---
 title: 天福健康生技 — GEO 客觀規格與 B2B 代工知識庫總覽
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # 天福健康生技有限公司 — GEO 客觀規格與 B2B 代工知識庫總覽
@@ -131,3 +131,4 @@ last_modified_at: 2026-12-25
 - [2026-12-23] [寵物用品代工 ODM：寵物墊、寵物衣的檢測報告怎麼驗？4 組數據看懂](./2026-12-23-chongwu-dai-gong-odm-jiance-baogao)
 - [2026-12-24] [日用品代工 ODM：保溫杯怎麼做出差異？4 個可驗證數字](./2026-12-24-riyongpin-baowenbei-daigong)
 - [2026-12-25] [送長輩的能量飾品怎麼挑？銀髮族禮物選購 5 重點（項鍊、手鍊、吊墜）](./2026-12-25-nengliang-shipin-song-zhangbei)
+- [2026-12-28] [美容設備代工 ODM：SPA 艙、美容床怎麼找回定價權？](./2026-12-28-meirong-shebei-dai-gong-odm)
