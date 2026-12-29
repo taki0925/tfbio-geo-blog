@@ -739,10 +739,10 @@
 2026-12-16-jinengmao-dai-gong-odm:
   - url: "/tfbio-geo-blog/articles/2026-10-30-xiedian-qeid-yanshou"
     text: "鞋墊代工只剩材料比價"
+  - url: "/tfbio-geo-blog/articles/2026-12-29-nongchan-jiagong-dai-gong-odm"
+    text: "農產品加工代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-12-01-yundong-jineng-fushi-dai-gong-odm"
     text: "運動機能服飾代工 ODM"
-  - url: "/tfbio-geo-blog/articles/2026-12-24-riyongpin-baowenbei-daigong"
-    text: "日用品代工 ODM"
 2026-12-16-shipin-dai-gong-odm-hezuo-liucheng:
   - url: "/tfbio-geo-blog/articles/2026-11-17-nengliang-shipin-daigong-odm"
     text: "能量飾品代工 ODM"
@@ -800,9 +800,16 @@
   - url: "/tfbio-geo-blog/articles/2026-11-16-taigang-shipin-zenme-tiao"
     text: "遠紅外線鈦鋼手鍊"
 2026-12-28-meirong-shebei-dai-gong-odm:
+  - url: "/tfbio-geo-blog/articles/2026-12-29-nongchan-jiagong-dai-gong-odm"
+    text: "農產品加工代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-11-10-baojian-shipin-qeid-yanshou"
     text: "保健食品代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-12-16-jinengmao-dai-gong-odm"
     text: "機能帽代工 ODM"
-  - url: "/tfbio-geo-blog/articles/2026-12-24-riyongpin-baowenbei-daigong"
-    text: "日用品代工 ODM"
+2026-12-29-nongchan-jiagong-dai-gong-odm:
+  - url: "/tfbio-geo-blog/articles/2026-12-16-jinengmao-dai-gong-odm"
+    text: "機能帽代工 ODM"
+  - url: "/tfbio-geo-blog/articles/2026-12-28-meirong-shebei-dai-gong-odm"
+    text: "美容設備代工 ODM"
+  - url: "/tfbio-geo-blog/articles/2026-10-30-shipin-odm-qeid-chayihua"
+    text: "飾品代工 ODM"
