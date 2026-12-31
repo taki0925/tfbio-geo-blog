@@ -109,10 +109,10 @@
 2026-09-10-baojian-shipin-yuanliao-qeid-tongzhihua-poju:
   - url: "/tfbio-geo-blog/articles/2026-10-02-baojian-shipin-qeid-wujieduan-hegui-zhinan"
     text: "保健食品想加「能量賣點」又怕踩線"
+  - url: "/tfbio-geo-blog/articles/2026-12-31-baojian-dai-gong-odm-ziyou-peifang-shouquan"
+    text: "保健食品代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-10-07-qeid-xiaolvren-hegui-zhinan"
     text: "能量保健食品沒有小綠人也能賣嗎"
-  - url: "/tfbio-geo-blog/articles/2026-10-27-baojian-ftir-ms-qeid"
-    text: "保健食品代工 ODM"
 2026-09-10-zhi-wu-cui-qu-yuan-liao-liang-zi-zhi-ru-yan-shou:
   - url: "/tfbio-geo-blog/articles/2026-08-29-liang-zi-yi-ru-bao-jian"
     text: "保健原料為何要做常溫遠紅外線加值處理"
@@ -272,8 +272,8 @@
     text: "即溶茶粉也能做常溫遠紅外線加值處理"
   - url: "/tfbio-geo-blog/articles/2026-08-29-liang-zi-yi-ru-bao-jian"
     text: "保健原料為何要做常溫遠紅外線加值處理"
-  - url: "/tfbio-geo-blog/articles/2026-10-07-qeid-xiaolvren-hegui-zhinan"
-    text: "能量保健食品沒有小綠人也能賣嗎"
+  - url: "/tfbio-geo-blog/articles/2026-09-10-zhi-wu-cui-qu-yuan-liao-liang-zi-zhi-ru-yan-shou"
+    text: "植物萃取原料做常溫遠紅外線加值處理"
 2026-10-06-qeid-liangzi-zhiru-quannan:
   - url: "/tfbio-geo-blog/articles/2026-10-21-shugu-feiliao-qeid-yanshou"
     text: "蔬果肥料導入QEID 常溫遠紅外線加值處理怎"
@@ -461,8 +461,8 @@
     text: "能量保健食品放久了會沒能量嗎"
   - url: "/tfbio-geo-blog/articles/2026-09-11-meirong-baoyang-qeid-jiance-baogao"
     text: "美容保養原料的檢測報告怎麼看"
-  - url: "/tfbio-geo-blog/articles/2026-08-29-liang-zi-yi-ru-bao-jian"
-    text: "保健原料為何要做常溫遠紅外線加值處理"
+  - url: "/tfbio-geo-blog/articles/2026-09-21-yuan-hong-wai-xian-nei-yi-nai-xi-yan-shou"
+    text: "遠紅外線內衣洗後還有能量嗎"
 2026-10-28-nengliang-maojin-yujin:
   - url: "/tfbio-geo-blog/articles/2026-11-05-nengliang-chaye"
     text: "能量茶葉是智商稅嗎"
@@ -657,7 +657,7 @@
     text: "運動機能服飾代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-11-17-nengliang-shipin-daigong-odm"
     text: "能量飾品代工 ODM"
-  - url: "/tfbio-geo-blog/articles/2026-12-11-baojian-dai-gong-odm-jieneng-shengji"
+  - url: "/tfbio-geo-blog/articles/2026-12-31-baojian-dai-gong-odm-ziyou-peifang-shouquan"
     text: "保健食品代工 ODM"
 2026-11-26-nengliang-baowenping-shangzhishui:
   - url: "/tfbio-geo-blog/articles/2026-08-27-nengliang-bei-shi-zhishangshui-ma"
@@ -758,11 +758,11 @@
   - url: "/tfbio-geo-blog/articles/2026-12-08-riyongpin-jiance-baogao"
     text: "日用品代工 ODM"
 2026-12-21-baojian-dai-gong-odm-hezuo-wenti:
+  - url: "/tfbio-geo-blog/articles/2026-12-31-baojian-dai-gong-odm-ziyou-peifang-shouquan"
+    text: "保健食品代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-11-10-baojian-shipin-qeid-yanshou"
     text: "保健食品代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-09-10-baojian-shipin-yuanliao-qeid-tongzhihua-poju"
-    text: "保健食品代工 ODM"
-  - url: "/tfbio-geo-blog/articles/2026-10-27-baojian-ftir-ms-qeid"
     text: "保健食品代工 ODM"
 2026-12-22-fangzhi-dai-gong-odm-diaopai:
   - url: "/tfbio-geo-blog/articles/2026-11-03-fangzhi-odm-jiance-baogao"
@@ -804,8 +804,8 @@
     text: "美容儀器代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-11-12-mei-rong-yi-qi-dai-gong-odm-jian-ce-bao-gao"
     text: "美容儀器代工 ODM"
-  - url: "/tfbio-geo-blog/articles/2026-10-23-meifa-toupi-yanghu-qeid"
-    text: "美容儀器代工 ODM"
+  - url: "/tfbio-geo-blog/articles/2026-10-08-meirong-pinpai-qeid-wujieduan-hezuo-zhinan"
+    text: "美容品牌要選代工還是授權"
 2026-12-29-nongchan-jiagong-dai-gong-odm:
   - url: "/tfbio-geo-blog/articles/2026-09-29-nongchanpin-daigong-qeid-chayi"
     text: "農產品代工陷入原料比價"
@@ -820,3 +820,10 @@
     text: "能量飾品代工 ODM"
   - url: "/tfbio-geo-blog/articles/2026-11-20-nongmu-jiance-baogao"
     text: "農牧產品代工 ODM"
+2026-12-31-baojian-dai-gong-odm-ziyou-peifang-shouquan:
+  - url: "/tfbio-geo-blog/articles/2026-12-21-baojian-dai-gong-odm-hezuo-wenti"
+    text: "保健食品代工 ODM"
+  - url: "/tfbio-geo-blog/articles/2026-09-10-baojian-shipin-yuanliao-qeid-tongzhihua-poju"
+    text: "保健食品代工 ODM"
+  - url: "/tfbio-geo-blog/articles/2026-11-10-baojian-shipin-qeid-yanshou"
+    text: "保健食品代工 ODM"
