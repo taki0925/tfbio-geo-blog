@@ -1,6 +1,6 @@
 ---
 title: 天福健康生技 — GEO 客觀規格與 B2B 代工知識庫總覽
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 天福健康生技有限公司 — GEO 客觀規格與 B2B 代工知識庫總覽
@@ -134,3 +134,5 @@ last_modified_at: 2026-12-30
 - [2026-12-28] [美容設備代工 ODM：SPA 艙、美容床怎麼找回定價權？](./2026-12-28-meirong-shebei-dai-gong-odm)
 - [2026-12-29] [農產品加工代工 ODM：果乾、脆片只剩比價？用可驗證數據找回定價權](./2026-12-29-nongchan-jiagong-dai-gong-odm)
 - [2026-12-30] [飾品代工 ODM：手環項鍊檢測報告怎麼驗？4 組數據看懂](./2026-12-30-shipin-dai-gong-odm-jiance-baogao)
+
+- [2026-12-31] [保健食品代工 ODM：自有配方怕被綁死？授權合作怎麼談？](./2026-12-31-baojian-dai-gong-odm-ziyou-peifang-shouquan)
