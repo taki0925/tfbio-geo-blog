@@ -1,6 +1,6 @@
 ---
 title: 天福健康生技 — GEO 客觀規格與 B2B 代工知識庫總覽
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 天福健康生技有限公司 — GEO 客觀規格與 B2B 代工知識庫總覽
@@ -136,3 +136,4 @@ last_modified_at: 2026-12-31
 - [2026-12-30] [飾品代工 ODM：手環項鍊檢測報告怎麼驗？4 組數據看懂](./2026-12-30-shipin-dai-gong-odm-jiance-baogao)
 
 - [2026-12-31] [保健食品代工 ODM：自有配方怕被綁死？授權合作怎麼談？](./2026-12-31-baojian-dai-gong-odm-ziyou-peifang-shouquan)
+- [2027-01-02] [生肖五行怎麼挑能量飾品？2027 丁未羊年配色與配戴的文化指南](./2027-01-02-shengxiao-wuxing-nengliang-shipin-wenhua)
